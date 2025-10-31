@@ -1,0 +1,17 @@
+/*
+Theme Name: MDev Theme
+Theme URI: https://example.com/mdev-theme
+Author: Morales Dev
+Author URI: https://example.com
+Description: Tema clásico base para el proyecto MDev.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mdev-theme
+Tags: blog, starter, classic
+*/
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
