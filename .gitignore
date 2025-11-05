@@ -2,4 +2,6 @@
 !/wp-content/
 !/wp-content/themes/
 !/wp-content/themes/mdev-theme/**
+!/wp-content/pligins/
+!/wp-content/pligins/mbroker/**
 !.gitignore
